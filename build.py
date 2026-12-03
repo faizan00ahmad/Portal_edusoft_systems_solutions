@@ -173,8 +173,20 @@ def foot(pre):
 </html>
 """
 
+def pos_video(p, pre):
+    """Video link for a video-demo product: "video" (YouTube) in catalog.json, else assets/video/<slug>.mp4, else data.json url."""
+    if p.get("video"):
+        return p["video"]
+    vfile, _ = video_for(p["slug"])
+    return f"{AP(pre)}{vfile}" if vfile else p["url"]
+
 def demo_href(p, pre):
     """(href, label, extra attributes) for the main action of a product."""
+    if p.get("demo") == "video":  # POS products: the demo is a video, not a login
+        v = pos_video(p, pre)
+        if v:
+            return e(v), T("Open POS video"), 'target="_blank" rel="noopener"'
+        return wa(T("Hi Edusoft, please show me the POS video of") + " " + p["name"]), T("Open POS video"), 'target="_blank" rel="noopener"'
     if p["type"] == "web" and not p["url"]:  # demo link not ready yet
         return wa(T("Hi Edusoft, I'd like a demo of") + " " + p["name"]), T("Ask for a demo"), 'target="_blank" rel="noopener"'
     if p["type"] == "web":
@@ -185,13 +197,17 @@ def demo_href(p, pre):
 
 def demo_btn(p, pre, cls="btn demo"):
     href, label, attrs = demo_href(p, pre)
-    icon = "fa-arrow-up-right-from-square" if p["type"] == "web" else "fa-android"
+    icon = "fa-circle-play" if p.get("demo") == "video" else "fa-arrow-up-right-from-square" if p["type"] == "web" else "fa-android"
     return f'<a class="{cls}" href="{href}" {attrs}>{label} <i class="{"fas" if p["type"] == "web" else "fab"} {icon}"></i></a>'
 
-LOGIN_DL = lambda p: (f"<dt>{T('Username')}</dt><dd><code>{e(p['username'])}</code></dd><dt>{T('Password')}</dt><dd><code>{e(p['password'])}</code></dd>"
+LOGIN_DL = lambda p: (f"<dt>{T('Demo')}</dt><dd>{T('POS video')}</dd>" if p.get("demo") == "video" else
+                      f"<dt>{T('Username')}</dt><dd><code>{e(p['username'])}</code></dd><dt>{T('Password')}</dt><dd><code>{e(p['password'])}</code></dd>"
                       if p['username'] else f"<dt>{T('Demo')}</dt><dd>{T('Link coming soon')}</dd>")
 
 def creds(p):
+    if p.get("demo") == "video":
+        return (f'<span class="cred soon"><i class="fas fa-video"></i> {T("Video demo")}</span>' if pos_video(p, "")
+                else f'<span class="cred soon"><i class="far fa-clock"></i> {T("POS video coming soon")}</span>')
     if not p["username"]:
         return f'<span class="cred soon"><i class="far fa-clock"></i> {T("Demo link coming soon")}</span>'
     return (f'<button class="cred" data-copy="{e(p["username"])}" title="{T('Copy username')}">{T('user')} <code>{e(p["username"])}</code> <i class="far fa-copy"></i></button>'
@@ -320,7 +336,7 @@ def screens_media(p, pre):
         return ""
     f = files[0]
     return (f'<div class="media screen"><div class="win">{WIN_BAR}<img src="{AP(pre)}assets/screens/{f.name}" alt="{e(p["name"])}: {e(screen_label(p, f))}"></div>'
-            f'<div class="chip-stat"><b>{T("Free")}</b><small>{T("live demo")}</small></div></div>')
+            f'<div class="chip-stat"><b>{T("Free")}</b><small>{T("POS video" if p.get("demo") == "video" else "live demo")}</small></div></div>')
 
 def screens_section(p, pre):
     """Section near the end of the page with every real screenshot."""
@@ -347,7 +363,7 @@ def product_page(p):
     elif vfile:
         media = f'<div class="media vid"><video controls preload="metadata" playsinline poster="{AP(pre)}{e(p["image"])}"><source src="{AP(pre)}{vfile}" type="video/{vext}"></video></div>'
     else:
-        media = screens_media(p, pre) or f'<div class="media"><img src="{AP(pre)}{e(p["image"])}" alt="{e(p["name"])}"><div class="chip-stat"><b>{T("Free")}</b><small>{T("live demo")}</small></div></div>'
+        media = screens_media(p, pre) or f'<div class="media"><img src="{AP(pre)}{e(p["image"])}" alt="{e(p["name"])}"><div class="chip-stat"><b>{T("Free")}</b><small>{T("POS video" if p.get("demo") == "video" else "live demo")}</small></div></div>'
     icons = ["fa-bolt", "fa-chart-line", "fa-shield-halved", "fa-layer-group", "fa-gears", "fa-file-lines", "fa-users", "fa-boxes-stacked"]
     body = "".join(f"<p>{e(x)}</p>" for x in p["intro"])
     if p.get("workflow"):
@@ -363,7 +379,7 @@ def product_page(p):
     related = [x for x in products if x["industry"] == p["industry"] and x["id"] != p["id"]][:3]
     if not related or p.get("suite") == "hmis":
         related = [x for x in products if x["type"] == p["type"] and x["id"] != p["id"] and x.get("suite") != "hmis"][:3]
-    demo_how = T(("Download the APK and install it on an Android phone." if APK_OK(p) else "Ask us on WhatsApp and we'll send the APK.") if is_app else ("Opens in a new tab." if p["url"] else "The live demo link is coming soon. Message us and we'll show it to you."))
+    demo_how = T(("Download the APK and install it on an Android phone." if APK_OK(p) else "Ask us on WhatsApp and we'll send the APK.") if is_app else (("Watch the POS video to see the counter in use." if pos_video(p, pre) else "The POS video is coming soon. Message us and we'll show it to you.") if p.get("demo") == "video" else "Opens in a new tab." if p["url"] else "The live demo link is coming soon. Message us and we'll show it to you."))
     lead = f"{p['tagline']} {p['audience']}" if LANG == "ur" else f"{p['tagline']} For {p['audience'][0].lower() + p['audience'][1:]}"
     h += f"""
 <header class="phero"><div class="wrap">

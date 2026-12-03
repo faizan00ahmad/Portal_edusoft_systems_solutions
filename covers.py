@@ -17,6 +17,8 @@ FONT = "Inter, 'Segoe UI', Roboto, Arial, sans-serif"
 
 # kpis: (label, value)  chart: bars|line|donut  rows: (title, meta, status)  chip: (title, sub)
 SPEC = {
+ "edusoft-store-manager": dict(screen="Counter billing", kpis=[("Today sales","Rs 1.4L"),("Bills","212"),("Low stock","9")], chart="bars",
+                      rows=[("Bill #8841","Cash · 14 items","Paid"),("Nestle Milk 1L","Barcode 8964000","Low stock"),("Bill #8842","Card · 3 items","Paid")], chip=("Bill printed","Change Rs 230 returned")),
  "edu-auto-dealers": dict(screen="Showroom stock", kpis=[("In stock", "38"), ("Sold MTD", "21"), ("Installments due", "Rs 12L")], chart="bars",
                       rows=[("Corolla Altis 2024", "Chassis NZE-4471", "Booked"), ("Honda CD 70", "Engine 88213", "Sold"), ("Civic Oriel 2022", "Used · Trade-in", "In stock")], chip=("Vehicle sold", "Invoice and delivery letter printed")),
  "edufuel": dict(screen="Shift summary", kpis=[("Litres sold", "18,420"), ("Tank stock", "62%"), ("Credit due", "Rs 4.1L")], chart="bars",

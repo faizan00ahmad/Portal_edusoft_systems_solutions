@@ -975,6 +975,112 @@
       ]
     },
     {
+      "id": 25,
+      "slug": "edusoft-store-manager",
+      "name": "Edusoft Store Manager",
+      "industry": "retail",
+      "icon": "fa-cash-register",
+      "demo": "video",
+      "tagline": "Point of sale for marts, stores and shops: barcode billing, stock, purchases and daily cash.",
+      "audience": "Marts, superstores, general stores, grocery and kiryana shops, and any retail counter.",
+      "intro": [
+        "Edusoft Store Manager is a fast counter POS: scan a barcode or search an item, and the bill prints in seconds with discount and change worked out.",
+        "Stock goes down with each sale and up with each purchase, so the owner always knows what is on the shelf, what is running low and how much the day earned."
+      ],
+      "workflow": [
+        "Add items with barcode, sale price, cost and opening stock, or import them in bulk.",
+        "Bill at the counter by scanning or searching, take cash or card, and print the receipt.",
+        "Enter supplier purchases and returns, and the stock updates on its own.",
+        "Close the day with cash in hand, sales, profit and low-stock lists."
+      ],
+      "features": [
+        [
+          "Barcode billing",
+          "Scan or search items and print a thermal receipt in seconds."
+        ],
+        [
+          "Stock control",
+          "Live stock per item, low-stock alerts and stock adjustment."
+        ],
+        [
+          "Purchases",
+          "Supplier bills, purchase returns and supplier ledgers."
+        ],
+        [
+          "Sale returns",
+          "Returns and exchanges against the original receipt."
+        ],
+        [
+          "Discounts & schemes",
+          "Item and bill discounts, and price changes in one place."
+        ],
+        [
+          "Customer accounts",
+          "Credit sales, customer ledgers and receipts."
+        ],
+        [
+          "Day close",
+          "Cash in hand, counter closing and expenses."
+        ],
+        [
+          "Reports",
+          "Daily sales, item-wise profit, stock value and best sellers."
+        ]
+      ],
+      "modules": [
+        [
+          "Counter (POS)",
+          [
+            "Barcode scan and item search",
+            "Thermal receipt printing",
+            "Hold and recall bills",
+            "Cash and card payments"
+          ]
+        ],
+        [
+          "Inventory",
+          [
+            "Items, categories and brands",
+            "Barcode label printing",
+            "Low-stock and reorder list",
+            "Stock adjustment"
+          ]
+        ],
+        [
+          "Purchases",
+          [
+            "Supplier bills and returns",
+            "Supplier ledgers",
+            "Purchase price history",
+            "Payments to suppliers"
+          ]
+        ],
+        [
+          "Accounts & reports",
+          [
+            "Daily sales and profit",
+            "Expenses and cash book",
+            "Customer credit ledgers",
+            "Stock value report"
+          ]
+        ]
+      ],
+      "faq": [
+        [
+          "How can I see it working?",
+          "Click Open POS video to watch the counter in use. For a live walkthrough, message us on WhatsApp."
+        ],
+        [
+          "Does it work with a barcode scanner and receipt printer?",
+          "Yes. Any USB barcode scanner and thermal receipt printer work with it."
+        ],
+        [
+          "Is it for a single shop or a chain?",
+          "Both. A single counter works on its own, and stores with several counters share one stock."
+        ]
+      ]
+    },
+    {
       "id": 16,
       "slug": "restaurant-manager-app",
       "name": "Restaurant Manager App",
