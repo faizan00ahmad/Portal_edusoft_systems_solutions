@@ -362,5 +362,19 @@
     "summary": "",
     "description": "",
     "linkStatus": 200
+  },
+  {
+    "id": 27,
+    "type": "web",
+    "category": "",
+    "name": "Book Shop Manager",
+    "isNew": true,
+    "username": "admin",
+    "password": "edu",
+    "url": "https://edubookshopweb.mohdsajidhameed.com/",
+    "image": "",
+    "summary": "",
+    "description": "",
+    "linkStatus": 200
   }
 ]

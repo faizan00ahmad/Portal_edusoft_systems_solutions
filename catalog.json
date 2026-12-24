@@ -1228,6 +1228,147 @@
       ]
     },
     {
+      "id": 27,
+      "slug": "book-shop-manager",
+      "name": "Book Shop Manager",
+      "industry": "retail",
+      "icon": "fa-book",
+      "tagline": "Book shop software: billing, stock by author and publisher, purchases and accounts.",
+      "audience": "Book shops, stationers, school book suppliers, publishers' outlets and stores with branches.",
+      "intro": [
+        "Book Shop Manager is made for selling books. Every title is kept with its author, publisher, topic, class and language, so staff can find it fast and reorder it on time.",
+        "Sales, purchases, stock, bank, payroll and accounts run in one system. The dashboard shows the day's sales, returns, cash in hand, latest bills and busiest hour."
+      ],
+      "workflow": [
+        "Add titles with author, publisher, topic, class and language, then print barcode labels.",
+        "Enter purchase orders and invoices, and place stock by location or branch.",
+        "Bill at the counter, or make an estimate first and turn it into a sale.",
+        "Close the cashier and the day, then check stock, profit and account reports."
+      ],
+      "features": [
+        [
+          "Counter sales",
+          "Sale invoices, returns and refunds, with hot keys for speed."
+        ],
+        [
+          "Book catalogue",
+          "Author, publisher, topic, class and language for every title."
+        ],
+        [
+          "Estimates",
+          "Prepare an estimate and convert it into a sale."
+        ],
+        [
+          "Purchases",
+          "Purchase orders, invoices, returns and demand lists."
+        ],
+        [
+          "Stock control",
+          "Stock in and out, transfers, stock taking and reorder levels."
+        ],
+        [
+          "Branch orders",
+          "Order, accept, cancel and transfer between branches."
+        ],
+        [
+          "Bank & payroll",
+          "Cheques, deposits, reconciliation, staff, attendance and salaries."
+        ],
+        [
+          "Accounts & reports",
+          "Vouchers, trial balance, balance sheet, sales and gross profit."
+        ]
+      ],
+      "modules": [
+        [
+          "Catalogue",
+          [
+            "Groups, categories and units",
+            "Authors, publishers and topics",
+            "Classes and languages",
+            "Bulk barcode printing"
+          ]
+        ],
+        [
+          "Sales",
+          [
+            "Sale invoice and sale return",
+            "Estimate to sale",
+            "Magazine membership",
+            "Cashier closing"
+          ]
+        ],
+        [
+          "Purchase & stock",
+          [
+            "Purchase order, invoice and return",
+            "Stock in, out and transfer",
+            "Stock taking by location",
+            "Reorder information"
+          ]
+        ],
+        [
+          "Branches",
+          [
+            "Branch orders",
+            "Order acceptance and cancellation",
+            "Branch transfer",
+            "Business unit reports"
+          ]
+        ],
+        [
+          "Bank",
+          [
+            "Account opening and cheque books",
+            "Deposits and cash drawn",
+            "Bank to bank transfer",
+            "Bank reconciliation"
+          ]
+        ],
+        [
+          "Payroll",
+          [
+            "Employees and staff groups",
+            "Biometric attendance",
+            "Loans, advances and overtime",
+            "Payroll sheet"
+          ]
+        ],
+        [
+          "Accounts",
+          [
+            "Cash and bank vouchers",
+            "General and future vouchers",
+            "Trial balance and cash flow",
+            "Income statement and balance sheet"
+          ]
+        ],
+        [
+          "Reports",
+          [
+            "Sales by category, product, party and cashier",
+            "Gross profit reports",
+            "Stock activity and product ledger",
+            "Salesman sales and commission"
+          ]
+        ]
+      ],
+      "faq": [
+        [
+          "How do I open the demo?",
+          "Click Open demo and sign in with username admin and password edu. It has sample data, so try anything."
+        ],
+        [
+          "Can I search books by author or publisher?",
+          "Yes. Each title is saved with its author, publisher, topic, class and language, and there are lists and reports for them."
+        ],
+        [
+          "Does it work for more than one branch?",
+          "Yes. Branches can order from each other and transfer stock, and reports can be seen by business unit."
+        ]
+      ]
+    },
+    {
       "id": 16,
       "slug": "restaurant-manager-app",
       "name": "Restaurant Manager App",
