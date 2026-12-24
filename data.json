@@ -348,5 +348,19 @@
     "summary": "",
     "description": "",
     "linkStatus": 0
+  },
+  {
+    "id": 26,
+    "type": "web",
+    "category": "",
+    "name": "Edu Accountant Gold",
+    "isNew": true,
+    "username": "admin",
+    "password": "edu",
+    "url": "https://eduactgoldweb.mohdsajidhameed.com/",
+    "image": "",
+    "summary": "",
+    "description": "",
+    "linkStatus": 200
   }
 ]

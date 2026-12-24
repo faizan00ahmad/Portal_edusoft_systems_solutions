@@ -80,6 +80,12 @@
       "label": "Auto dealers & showrooms",
       "icon": "fa-car",
       "intro": "Software for car and bike dealers, showrooms and used-vehicle traders."
+    },
+    {
+      "id": "accounts",
+      "label": "Accounts & finance",
+      "icon": "fa-calculator",
+      "intro": "Accounting software for businesses and accountants: vouchers, bank, payroll and financial statements."
     }
   ],
   "products": [
@@ -1077,6 +1083,147 @@
         [
           "Is it for a single shop or a chain?",
           "Both. A single counter works on its own, and stores with several counters share one stock."
+        ]
+      ]
+    },
+    {
+      "id": 26,
+      "slug": "edu-accountant-gold",
+      "name": "Edu Accountant Gold",
+      "industry": "accounts",
+      "icon": "fa-calculator",
+      "tagline": "Complete accounting software: vouchers, bank, parties, payroll and financial statements.",
+      "audience": "Businesses, accountants, finance offices and companies with more than one business unit.",
+      "intro": [
+        "Edu Accountant Gold keeps the full books of a business: cash and bank vouchers, journal entries, parties, sales and payroll, all posting to the same accounts.",
+        "The home screen shows cash in hand, bank balance, income, expense, receivables and payables, confirms that debit and credit are equal, and lists what needs attention today."
+      ],
+      "workflow": [
+        "Set up the session, business units, accounts, parties and bank accounts.",
+        "Enter cash, bank and journal vouchers, sales and salaries as they happen.",
+        "Check the attention list: open accounting day, unpaid salaries, invoices due and records waiting for validation.",
+        "Close the day, then read the statements and reports for one unit or the whole business."
+      ],
+      "features": [
+        [
+          "Vouchers",
+          "Cash receipt, cash payment, bank receipt, bank payment and journal vouchers."
+        ],
+        [
+          "Bank & cheques",
+          "Accounts, cheque books, deposits, cash drawn and cheques received."
+        ],
+        [
+          "Payroll",
+          "Staff, absences, overtime, advances, loans and the payroll sheet."
+        ],
+        [
+          "Financial position",
+          "Assets, liabilities, equity, profit, receivables and payables on one screen."
+        ],
+        [
+          "Sales & parties",
+          "Sale invoices, regular payments, parties and products."
+        ],
+        [
+          "Business units",
+          "Cash, bank, income, expense and net result for each unit."
+        ],
+        [
+          "Needs attention",
+          "Alerts for an open day, due invoices, unpaid salaries and validation."
+        ],
+        [
+          "Statements & audit log",
+          "Trial balance, income statement, balance sheet, and a log of every edit and deletion."
+        ]
+      ],
+      "modules": [
+        [
+          "Setup",
+          [
+            "Company and business units",
+            "Accounts entry",
+            "Parties and party types",
+            "Products and regular payment types"
+          ]
+        ],
+        [
+          "Transactions",
+          [
+            "Cash receipt, payment and transfer vouchers",
+            "Bank receipt and payment vouchers",
+            "Journal and future vouchers",
+            "Sales and regular payments"
+          ]
+        ],
+        [
+          "Bank system",
+          [
+            "Bank account opening",
+            "Cheque book issue and cancellation",
+            "Cash deposit and cash drawn",
+            "Cheques received, single or multiple"
+          ]
+        ],
+        [
+          "Payroll",
+          [
+            "Staff groups, employees and absences",
+            "Overtime and short time",
+            "Advances, loans and rescheduling",
+            "Payroll sheet"
+          ]
+        ],
+        [
+          "Statements",
+          [
+            "Chart of accounts",
+            "Trial balance",
+            "Income statement and balance sheet",
+            "Statement and cash book designer"
+          ]
+        ],
+        [
+          "Reports",
+          [
+            "Daily and future vouchers",
+            "Bank receipts, payments and cheque book",
+            "Payroll, loans and salary by group",
+            "Working capital, markup and sales detail"
+          ]
+        ],
+        [
+          "Utilities",
+          [
+            "Daily accounts closing",
+            "Financial sessions and opening balances",
+            "Users, groups and permissions",
+            "Data backup and restore"
+          ]
+        ],
+        [
+          "Audit log",
+          [
+            "Edited and deleted records",
+            "User activity",
+            "Login history",
+            "Voucher number register"
+          ]
+        ]
+      ],
+      "faq": [
+        [
+          "How do I open the demo?",
+          "Click Open demo and sign in with username admin and password edu. It has sample data, so try anything."
+        ],
+        [
+          "Is it for one business or several?",
+          "Both. Add a business unit for each branch or company, then see one unit or all of them together."
+        ],
+        [
+          "Does payroll post to the accounts?",
+          "Yes. Salaries, loans and advances create their own vouchers, so nothing is entered twice."
         ]
       ]
     },

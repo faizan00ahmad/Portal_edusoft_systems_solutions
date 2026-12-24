@@ -11,12 +11,14 @@ from html import escape as e
 ROOT = Path(__file__).parent
 cat = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8-sig"))
 raw = {r["id"]: r for r in json.loads((ROOT / "data.json").read_text(encoding="utf-8-sig"))}
-COLORS = {"healthcare": "#0e8f9a", "education": "#5856d6", "retail": "#e2702a", "food": "#d9443a", "agri": "#6f9a1e", "enterprise": "#12884a", "fuel": "#1f6fb2", "distribution": "#b7791f", "invoicing": "#2b6cb0", "pharmacy": "#0e8f9a", "auto": "#c2410c"}
+COLORS = {"healthcare": "#0e8f9a", "education": "#5856d6", "retail": "#e2702a", "food": "#d9443a", "agri": "#6f9a1e", "enterprise": "#12884a", "fuel": "#1f6fb2", "distribution": "#b7791f", "invoicing": "#2b6cb0", "pharmacy": "#0e8f9a", "auto": "#c2410c", "accounts": "#0f6076"}
 OUT = ROOT / "assets" / "covers"
 FONT = "Inter, 'Segoe UI', Roboto, Arial, sans-serif"
 
 # kpis: (label, value)  chart: bars|line|donut  rows: (title, meta, status)  chip: (title, sub)
 SPEC = {
+ "edu-accountant-gold": dict(screen="Accounts overview", kpis=[("Cash in hand", "Rs 4.2L"), ("Income", "Rs 18L"), ("Expense", "Rs 11L")], chart="bars",
+                      rows=[("CRV-118", "Cash receipt", "Posted"), ("BPV-42", "Bank payment", "Posted"), ("JV-9", "Journal voucher", "Pending")], chip=("Books balanced", "Debit and credit are equal")),
  "edusoft-store-manager": dict(screen="Counter billing", kpis=[("Today sales","Rs 1.4L"),("Bills","212"),("Low stock","9")], chart="bars",
                       rows=[("Bill #8841","Cash · 14 items","Paid"),("Nestle Milk 1L","Barcode 8964000","Low stock"),("Bill #8842","Card · 3 items","Paid")], chip=("Bill printed","Change Rs 230 returned")),
  "edu-auto-dealers": dict(screen="Showroom stock", kpis=[("In stock", "38"), ("Sold MTD", "21"), ("Installments due", "Rs 12L")], chart="bars",
